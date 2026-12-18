@@ -2,6 +2,7 @@
 import datetime as dt, json, os, time
 import requests
 from .base import Side, VenueGame, Quote
+import base64, datetime as dt, json, os, time
 
 BASE = "https://cash.api.prophetx.co/partner"
 SESSION_FILE = os.path.expanduser("~/.prophetx_session.json")
@@ -178,3 +179,17 @@ def best(levels):
     if not ok: return None, 0.0, None
     b = min(ok, key=lambda x: cost(x["price"]))
     return cost(b["price"]), float(b.get("value") or b.get("quantity") or 0), b["price"]
+
+def log(*a): print(time.strftime("%H:%M:%S"), *a, flush=True)
+
+
+def decode(x):
+    """ProphetX messages nest JSON in strings and base64; peel layers until we reach a dict/list."""
+    for _ in range(4):
+        if isinstance(x, (dict, list)): return x
+        if not isinstance(x, str): return None
+        try: x = json.loads(x); continue
+        except ValueError: pass
+        try: x = base64.b64decode(x).decode()
+        except Exception: return None
+    return x if isinstance(x, (dict, list)) else None
