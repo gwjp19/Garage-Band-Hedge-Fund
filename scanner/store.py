@@ -1,5 +1,4 @@
-"""CSV files the dashboard reads. Everything is appended; nothing is rewritten except trades.csv
-when trades settle."""
+"""CSV files the dashboard reads."""
 import csv, os, datetime as dt
 from . import config
 
