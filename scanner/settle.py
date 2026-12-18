@@ -1,7 +1,4 @@
-"""Settles open paper trades once both venues have resolved the game.
-
-    python -m scanner.settle
-"""
+"""Settles open paper trades once both venues have resolved the game."""
 import time
 from . import store
 from .venues import kalshi, polymarket_us
@@ -44,3 +41,5 @@ def run():
 
 if __name__ == "__main__":
     run()
+
+
