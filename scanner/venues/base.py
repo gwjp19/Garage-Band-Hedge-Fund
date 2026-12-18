@@ -1,10 +1,9 @@
-"""What every venue module provides. To add Novig or ProphetX later, write a module with these
-three functions and register it in run.py."""
+"""What every venue module provides. To add Novig or ProphetX later, write a module with these"""
 from dataclasses import dataclass, field
 
 @dataclass
 class Side:
-    key: str          # venue's id for buying this team (Kalshi market ticker / Polymarket side)
+    key: str
     name: str         # team name as the venue shows it
 
 @dataclass
