@@ -88,6 +88,6 @@ environment variables. Never put keys in the code: the repo is public.
 
 - **Fee Update (Nov 21, 2026):** The Polymarket US taker coefficient was changed from the assumed 0.06 to the actual Tier One 0.095. It will be held at 0.095 during the full paper testing to ensure the model is profitable even in less favorable conditions. It is worth noting that any trades before this date are slightly optimistic.
 - **More venues (Nov–Dec 2026):** Added ProphetX (`venues/prophetx.py`), a Gemini vs Kalshi scan (`gemini_scan.py`), and speed tests for each venue (`scanner/speed/`).
-- **Code cleanup and data reset (Dec 2026):** Reorganized the code into folders and moved the live trading code to a private repo. Paper-trading results were reset so `data/` only holds runs from after these changes; earlier results are still in the repo's git history.
+- **Code cleanup and data reset (Dec 17, 2026):** Reorganized the code into folders and moved the live trading code to a private repo. Paper-trading results were reset so `data/` only holds runs from after these changes; earlier results are still in the repo's git history.
 
 **Built With Help From AI**
