@@ -1,2 +1,4 @@
 game_key,sport,combo,opened_utc,closed_utc,seconds_open,phase_at_open,min_from_start_at_open,best_profit_per_pair,best_pairs,polls,traded
 KXNCAAFGAME-26DEC18CONNFAU,cfb,0,2026-12-18T16:31:33Z,2026-12-18T16:31:53Z,20,in-game,31.6,0.02804,100,1,True
+KXNCAAFGAME-26DEC18CONNFAU,cfb,0,2026-12-18T16:42:33Z,2026-12-18T16:42:53Z,20,in-game,42.6,0.00959,75,1,True
+KXNCAAFGAME-26DEC18CONNFAU,cfb,0,2026-12-18T16:44:33Z,2026-12-18T16:44:53Z,20,in-game,44.6,0.00952,25,1,True
