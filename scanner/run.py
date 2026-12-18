@@ -1,9 +1,4 @@
-"""Live scanner: finds Kalshi vs Polymarket US price gaps on college games and paper-trades them.
-
-    python -m scanner.run                 # loop until no games are left (or MAX_RUN_MIN)
-    python -m scanner.run --minutes 10    # stop after 10 minutes
-    python -m scanner.run --once          # one pass, for testing
-"""
+"""Live scanner: finds Kalshi vs Polymarket US price gaps on sports games and paper-trades them."""
 import argparse, os, sys, time, traceback, uuid, threading
 from . import config, store, settle, sync
 from .pricing import price_pair, usable
@@ -51,8 +46,12 @@ class Scanner:
         self.recheck_rows = []
         self.recheck_lock = threading.Lock()
 
+    def get_quotes(self, kg, pg):
+        """Current order books for one game: (Kalshi quote, Polymarket US quote)."""
+        return kalshi.quote(kg), polymarket_us.quote(pg)
+
     def scan_game(self, kg, pg, k2p):
-        pq = polymarket_us.quote(pg); kq = kalshi.quote(kg)
+        kq, pq = self.get_quotes(kg, pg)
         now = time.time(); mins = (now - start_of(kg, pg)) / 60
         phase = "pregame" if mins < 0 else "in-game"
         gap_sec = abs(kq.ts - pq.ts)
@@ -104,6 +103,7 @@ class Scanner:
                "poly_price": p_ask[j], "poly_qty_avail": p_qty[j], "quote_gap_sec": round(gap_sec, 2),
                "kalshi_side": i, "poly_side": k2p[j], "status": "open", **pr}
         store.append("trades.csv", store.TRADES, [row])
+        self.last_trade_id = row["trade_id"]
         threading.Thread(target=self.recheck, args=(kg, pg, k2p, i, row["trade_id"], time.time()), daemon=True).start()
         log(f"PAPER TRADE {kg.game_id}: {pr['pairs']} pairs, {kg.sides[i].name} on Kalshi @ {kq.ask[i]}, "
             f"{pg.sides[k2p[j]].name} on Polymarket US @ {p_ask[j]}, locks ${pr['locked_profit']:.2f}")
@@ -118,13 +118,12 @@ class Scanner:
         for key in list(self.open_gaps): self.close_gap(key)
 
     def recheck(self, kg, pg, k2p, i, trade_id, trade_ts):
-        """Runs in its own thread after a paper trade. Re-reads both books at each delay in
-        config.RECHECK_SECONDS and records whether the same combo is still profitable."""
+        """Runs in its own thread after a paper trade."""
         j = 1 - i
         for delay in config.RECHECK_SECONDS:
             time.sleep(max(0, trade_ts + delay - time.time()))      # wait until `delay` seconds after the trade
             try:
-                pq = polymarket_us.quote(pg); kq = kalshi.quote(kg)
+                kq, pq = self.get_quotes(kg, pg)
             except Exception as e:
                 log("recheck error", kg.game_id, repr(e)[:150]); continue
             p_ask = [pq.ask[k2p[s]] for s in (0, 1)]; p_qty = [pq.qty[k2p[s]] for s in (0, 1)]   # aligned to Kalshi sides
