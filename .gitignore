@@ -1,8 +1,25 @@
 __pycache__/
 *.pyc
 .venv/
-data/*.tmp
 .DS_Store
+data/*.tmp
+
+# keys and sessions (never commit these)
 .env
+*.env
+*.env.py
+*env*.py
+!.env.example
 *.pem
-data_stream/
+.prophetx_session*.json
+.prophetx_sandbox_session*.json
+
+# local test output (data/ itself is committed by the scanner)
+data_*/
+gemini*/
+gemini_speed.csv
+*.db
+*.log
+*.jsonl
+HALTED
+STOP
