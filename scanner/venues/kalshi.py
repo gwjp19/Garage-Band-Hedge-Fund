@@ -1,3 +1,15 @@
+"""Kalshi public market data (no login needed)."""
+import time, datetime as dt
+from ..http import RateLimitedSession
+from .. import config
+from .base import Side, VenueGame, Quote
+
+API = "https://api.elections.kalshi.com/trade-api/v2"
+S = RateLimitedSession(config.KALSHI_RPS, "kalshi")
+
+def _ts(s):
+    return dt.datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp()
+    
 def list_games(sport, series):
     """Open game-winner events in a series."""
     markets, cursor = [], None
