@@ -1,9 +1,4 @@
-"""Saves the scanner's CSV files to GitHub without ever deleting rows that another run already saved.
-
-The old way (git pull --rebase -X theirs) let a run whose copy of the data was hours old overwrite
-newer rows. Now, before every save, the scanner downloads the latest data from GitHub, combines it
-with its own data row by row, and only then commits on top of the latest version.
-"""
+"""Saves the scanner's CSV files to GitHub without ever deleting rows that another run already saved."""
 import csv, glob, io, os, subprocess, time
 from . import config, store
 
@@ -30,14 +25,13 @@ def read_local(path):
 
 
 def read_remote(path):
-    """The file as it is on GitHub right now (after `git fetch`). Empty if it doesn't exist there."""
+    """The file as it is on GitHub right now (after `git fetch`)."""
     r = git("show", f"origin/main:{path}")
     return list(csv.DictReader(io.StringIO(r.stdout))) if r.returncode == 0 else []
 
 
 def merge_rows(remote, local, key, is_trades=False):
-    """Every row from both versions, once each. When both have the same row, the local one wins,
-    except that a settled trade is never replaced by an older 'open' copy of itself."""
+    """Every row from both versions, once each."""
     merged = {}
     for row in remote + local:
         k = tuple(row.get(c, "") for c in key)
@@ -60,7 +54,7 @@ def write(path, header, rows, sort_col):
 
 
 def merge_with_github():
-    """Folds GitHub's latest data into the local files. Returns the files this run should commit."""
+    """Folds GitHub's latest data into the local files."""
     files = []
     for name, key in KEYS.items():
         path = os.path.join(config.DATA_DIR, name)
@@ -78,15 +72,14 @@ def merge_with_github():
 
 
 def save(log=print, tries=5):
-    """Merge with GitHub, commit only the data files on top of GitHub's latest commit, push.
-    If someone else pushed in between, start over (up to `tries` times)."""
+    """Merge with GitHub, commit only the data files on top of GitHub's latest commit, push."""
     if os.environ.get("GIT_COMMIT") != "1":
         return
     for attempt in range(tries):
         if git("fetch", "-q", "origin", "main").returncode != 0:
             log("git: fetch failed"); time.sleep(5); continue
         files = merge_with_github()
-        git("reset", "-q", "--mixed", "origin/main")    # point at GitHub's latest commit; files on disk stay as they are
+        git("reset", "-q", "--mixed", "origin/main")
         if files:
             git("add", "--", *files)                     # stage ONLY our data files, never code or deletions
         if git("diff", "--cached", "--quiet").returncode == 0:
