@@ -1,0 +1,4 @@
+trade_id,delay_sec,actual_sec,still_profitable,profit_per_pair,pairs,kalshi_price,poly_price
+12b319bcf5,1,1.21,True,0.02804,100,0.23,0.71
+12b319bcf5,2,2.2,True,0.03825,32,0.22,0.71
+12b319bcf5,5,5.31,False,-0.04258,100,0.22,0.795
