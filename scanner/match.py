@@ -37,9 +37,7 @@ def side_score(k_name, p_names):
     return max(sim(k, norm(n)) for n in p_names)
 
 def match(kalshi_games, poly_games, max_start_diff_h=6, min_score=150):
-    """Returns list of (kalshi_game, poly_game, k_to_p) where k_to_p[i] = Polymarket side index for
-    Kalshi side i. Each game is used once; best scores win. The venues sometimes disagree on start
-    time by a couple of hours, so the window is wide; team names do the real work."""
+    """Returns list of (kalshi_game, poly_game, k_to_p) where k_to_p[i] = Polymarket side index for Kalshi side i."""
     cands = []
     for kg in kalshi_games:
         for pg in poly_games:
@@ -55,3 +53,26 @@ def match(kalshi_games, poly_games, max_start_diff_h=6, min_score=150):
         if kg.game_id in used_k or pg.game_id in used_p: continue
         used_k.add(kg.game_id); used_p.add(pg.game_id); out.append((kg, pg, k2p, sc))
     return out
+
+
+def num(x):
+    if isinstance(x, dict): x = x.get("value")
+    try: return float(x)
+    except (TypeError, ValueError): return None
+
+
+def words(s):
+    s = (s or "").lower().replace("&", " and ").replace("\u2212", "-")
+    s = re.sub(r"(?<!\d)\.|\.(?!\d)", "", s)          # "J.D." -> "jd", but keep "5.50"
+    s = re.sub(r"(^|[\s(<>=])-\s?(?=\d)", r"\1neg", s)
+    return set(w for w in re.findall(r"neg\d+(?:\.\d+)?|[a-z]+|\d+(?:\.\d+)?", s)
+               if w not in {"the", "a", "of", "yes", "will", "be"})
+
+
+def similarity(a, b):
+    wa, wb = words(a), words(b)
+    if not wa or not wb: return 0.0
+    isnum = lambda w: w[0].isdigit() or (w.startswith("neg") and w[3:4].isdigit())
+    na, nb = {w for w in wa if isnum(w)}, {w for w in wb if isnum(w)}
+    if na != nb: return 0.0                        # "$5.00" and "$5.50" are different outcomes
+    return len(wa & wb) / len(wa | wb)
