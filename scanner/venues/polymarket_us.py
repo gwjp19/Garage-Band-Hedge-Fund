@@ -1,5 +1,4 @@
-"""Polymarket US public market data (no login needed). One market per game; its 'long' side is one
-team (buy at the best offer) and its 'short' side is the other (buy at 1 - best bid)."""
+"""Polymarket US public market data (no login needed)."""
 import time, datetime as dt
 from ..http import RateLimitedSession
 from .. import config
@@ -35,7 +34,7 @@ def list_games(sport, prefix):
     return games
 
 def quote(game):
-    md = S.get(f"{API}/markets/{game.game_id}/book", {"nc": random.getrandbits(48)}).get("marketData", {})
+    md = S.get(f"{API}/markets/{game.game_id}/book").get("marketData", {})
     ts = time.time()
     if md.get("state") != "MARKET_STATE_OPEN":
         return Quote([None, None], [0, 0], ["", ""], ts, False, md.get("state", "no data"))
@@ -56,6 +55,5 @@ def result(game):
     if m.get("status") != "MARKET_STATUS_RESOLVED": return None
     prices = [s.get("price") for s in m.get("marketSides", [])]
     if sorted(prices) != ["0", "1"]: return "void"
-    # marketSides come back in the same order list_games saw them; return (index, team name)
     i = prices.index("1"); t = m["marketSides"][i]["team"]
     return i, (t.get("safeName") or t["name"])
