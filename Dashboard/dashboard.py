@@ -7,7 +7,6 @@ import matplotlib.dates as mdates
 from zoneinfo import ZoneInfo
 
 ET = ZoneInfo("America/New_York")
-FEE_CHANGE = pd.Timestamp("2026-11-21 16:16", tz=ET)   
 
 st.set_page_config(page_title="Garage Band Hedge Fund", layout="wide")
 
@@ -39,9 +38,6 @@ if not closed_bets.empty:
   ax.set_facecolor(SURFACE)
   ax.axhline(0, color=INK_2, linewidth=1)
   ax.plot(closed_bets["settled_et"], closed_bets["pnl"].cumsum(), color=SERIES, linewidth=2)
-  ax.axvline(FEE_CHANGE, color=INK_2, linestyle="--", linewidth=1.2)
-  ax.annotate("Fee raised to 0.095", xy=(FEE_CHANGE, 1), xycoords=("data", "axes fraction"),
-              xytext=(-4, -4), textcoords="offset points", ha="right", va="top", fontsize=8, color=INK_2)
   ax.xaxis.set_major_formatter(mdates.DateFormatter("%b %d %-I%p", tz=ET))
   for s in ("top", "right"):
     ax.spines[s].set_visible(False)
@@ -93,7 +89,7 @@ with tab_overview:
   st.write("- Price Checking (price must add up to less than $1 after fees)")
   st.write("- Logs Paper Trade")
   st.write("- Settling Trades After Game")
-  st.write("The scanner started operating with a Polymarket US taker coefficient of 0.06 but has been updated to the true tier one 0.095. It will stay at 0.095 to ensure the scanner can work in less favorable conditions. The dotted line on the graph is when the change takes place.")
+  st.write("The scanner operates with a Polymarket US tier one coeffiencint of 0.095. It will stay at 0.095 to ensure the scanner can work in less favorable conditions.")
   st.subheader("Current Drawbacks")
   st.write("- Fills: Both orders have to be filled on two different sites, and if one misses the scanner is left holding a one sided trade")
   st.write("- Size: Many of these gaps will only have a few contracts available")
