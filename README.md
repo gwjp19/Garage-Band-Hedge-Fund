@@ -6,7 +6,7 @@ venue and the other team on the other venue costs less than $1 per pair after fe
 legs pays $1 whoever wins, so a filled pair locks in `$1 - cost`. Nothing in this repo places real orders.
 
 Runs on GitHub Actions (free unlimited minutes for public repos) and commits its results to `data/`
-as CSV files for the dashboard (`dashboard.py`) to read.
+as CSV files for the dashboard (`Dashboard/dashboard.py`) to read.
 
 ## Repo layout
 
@@ -16,7 +16,7 @@ as CSV files for the dashboard (`dashboard.py`) to read.
 | `scanner/venues/` | One module per exchange (Kalshi, Polymarket US, ProphetX), plus `auth.py` for request signing | Kalshi / Polymarket US market data: no. ProphetX: yes |
 | `scanner/gemini_scan.py` | Compares Gemini Predictions against Kalshi, checking any gap against both real order books | No |
 | `scanner/speed/` | Speed tests: `latency_test` (distance to Kalshi and Polymarket US), `px_speed` (ProphetX order timing), `gemini_speed` (Gemini order timing) | `latency_test`: no. The other two: yes |
-| `dashboard.py` | Streamlit page that reads `data/trades.csv` from this repo | No |
+| `Dashboard/dashboard.py` | Streamlit page that reads `data/trades.csv` from this repo | No |
 
 Scripts that need keys read them from a `.env` file. Copy `.env.example` to `.env` and fill in only
 the ones you need. Never commit `.env`: the repo is public. The live websocket scanners and the
