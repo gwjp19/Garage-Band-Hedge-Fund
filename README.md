@@ -8,14 +8,6 @@ legs pays $1 whoever wins, so a filled pair locks in `$1 - cost`. Nothing in thi
 Runs on GitHub Actions (free unlimited minutes for public repos) and commits its results to `data/`
 as CSV files for the dashboard (`dashboard.py`) to read.
 
-## Setup
-
-1. Push this folder to a **public** GitHub repo.
-2. Repo **Settings → Actions → General → Workflow permissions**: choose **Read and write permissions**
-   (lets the job commit `data/`).
-3. **Actions** tab → enable workflows → open **live scanner** → **Run workflow** to start it once by hand.
-   After that it starts itself every 30 minutes; if a run is already going, the next one waits.
-
 Run locally (no API keys needed):
 
 ```bash
