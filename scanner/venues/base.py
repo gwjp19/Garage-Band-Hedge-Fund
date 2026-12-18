@@ -1,4 +1,4 @@
-"""What every venue module provides. To add Novig or ProphetX later, write a module with these"""
+"""The shared shapes every venue module returns (games, sides and quotes)."""
 from dataclasses import dataclass, field
 
 @dataclass
