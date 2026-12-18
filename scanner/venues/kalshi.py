@@ -1,17 +1,5 @@
-"""Kalshi public market data (no login needed)."""
-import time, datetime as dt
-from ..http import RateLimitedSession
-from .. import config
-from .base import Side, VenueGame, Quote
-
-API = "https://api.elections.kalshi.com/trade-api/v2"
-S = RateLimitedSession(config.KALSHI_RPS, "kalshi")
-
-def _ts(s):
-    return dt.datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp()
-
 def list_games(sport, series):
-    """Open game-winner events in a series. Each game is one event with two markets (one per team)."""
+    """Open game-winner events in a series."""
     markets, cursor = [], None
     while True:
         p = {"series_ticker": series, "status": "open", "limit": 1000}
@@ -25,20 +13,18 @@ def list_games(sport, series):
     games = []
     for ev, ms in by_event.items():
         if len(ms) != 2: continue
-        # Kalshi's expected expiration is about 3 h after the start for these series
         start = _ts(ms[0]["expected_expiration_time"]) - 3 * 3600
         games.append(VenueGame("kalshi", ev, sport, [Side(m["ticker"], m["yes_sub_title"]) for m in ms], start))
     return games
 
 def _best_bid(levels):
-    """Kalshi lists resting BIDS in ascending price; best is the highest. Returns (price, qty)."""
+    """Kalshi lists resting BIDS in ascending price; best is the highest."""
     if not levels: return None, 0.0
     p, q = max(((float(a), float(b)) for a, b in levels), key=lambda x: x[0])
     return p, q
 
 def quote(game):
-    """Two ways to buy team X on Kalshi: YES on X's market (pay 1 - best NO bid on X),
-    or NO on the other team's market (pay 1 - best YES bid there). Take the cheaper."""
+    """Two ways to buy team X on Kalshi: YES on X's market (pay 1 - best NO bid on X), or NO on the other team's market (pay 1 - best YES bid there)."""
     books = []
     for side in game.sides:
         ob = S.get(f"{API}/markets/{side.key}/orderbook").get("orderbook_fp", {})
