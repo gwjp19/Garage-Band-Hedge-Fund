@@ -8,15 +8,6 @@ legs pays $1 whoever wins, so a filled pair locks in `$1 - cost`. Nothing in thi
 Runs on GitHub Actions (free unlimited minutes for public repos) and commits its results to `data/`
 as CSV files for the dashboard (`dashboard.py`) to read.
 
-Run locally (no API keys needed):
-
-```bash
-pip install -r requirements.txt
-python -m scanner.run --minutes 10     # scan for 10 minutes (no git commits unless GIT_COMMIT=1)
-python -m scanner.settle               # settle finished paper trades
-python tests/test_pricing.py           # fee / pricing / order-book checks
-```
-
 ## Repo layout
 
 | Folder / file | What it is | Needs API keys? |
