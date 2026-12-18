@@ -8,3 +8,6 @@ trade_id,delay_sec,actual_sec,still_profitable,profit_per_pair,pairs,kalshi_pric
 d3f8ae1062,1,1.2,True,0.00959,75,0.22,0.74
 d3f8ae1062,2,2.21,True,0.00959,75,0.22,0.74
 d3f8ae1062,5,5.21,True,0.00959,75,0.22,0.74
+e8f85306c5,1,1.21,True,0.03218,100,0.75,0.19
+e8f85306c5,2,2.2,True,0.03218,100,0.75,0.19
+e8f85306c5,5,5.2,True,0.03218,100,0.75,0.19
