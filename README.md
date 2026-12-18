@@ -90,4 +90,11 @@ environment variables. Never put keys in the code: the repo is public.
 - **More venues (Nov–Dec 2026):** Added ProphetX (`venues/prophetx.py`), a Gemini vs Kalshi scan (`gemini_scan.py`), and speed tests for each venue (`scanner/speed/`).
 - **Code cleanup and data reset (Dec 17, 2026):** Reorganized the code into folders and moved the live trading code to a private repo. Paper-trading results were reset so `data/` only holds runs from after these changes; earlier results are still in the repo's git history.
 
+## Live trading code
+
+The live trading tools are kept in a separate private repo, including websocket scanners for
+Kalshi vs Polymarket US, Kalshi vs ProphetX and ProphetX vs Polymarket US, the real-order bots
+(hedging and automatic unwinds), safety controls (loss caps, kill switch, auto-halt), and
+millisecond gap timing. If you'd like access, reach out on [LinkedIn](https://www.linkedin.com/in/george-porter-app).
+
 **Built With Help From AI**
