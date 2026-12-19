@@ -17,6 +17,9 @@ trade_id,delay_sec,actual_sec,still_profitable,profit_per_pair,pairs,kalshi_pric
 05d1abdb9e,1,1.39,True,0.02267,51,0.62,0.32
 05d1abdb9e,2,2.37,True,0.02267,51,0.62,0.32
 05d1abdb9e,5,5.17,True,0.02267,51,0.62,0.32
+065bb32ea4,1,1.2,True,0.02319,47,0.94,0.03
+065bb32ea4,2,2.2,True,0.01384,100,0.95,0.03
+065bb32ea4,5,5.2,False,-0.01876,100,0.95,0.06
 07ab41e0ab,1,1.25,True,0.00953,32,0.22,0.74
 07ab41e0ab,2,2.21,False,0.002,0,0.22,0.74
 07ab41e0ab,5,5.21,True,0.03047,32,0.2,0.74
@@ -89,6 +92,9 @@ trade_id,delay_sec,actual_sec,still_profitable,profit_per_pair,pairs,kalshi_pric
 15e31fde4d,1,1.5,True,0.01194,100,0.04,0.94
 15e31fde4d,2,2.25,True,0.01194,100,0.04,0.94
 15e31fde4d,5,5.2,True,0.01194,100,0.04,0.94
+164707a3f3,1,1.2,True,0.01087,8,0.04,0.94
+164707a3f3,2,2.2,True,0.01087,8,0.04,0.94
+164707a3f3,5,5.2,True,0.01087,8,0.04,0.94
 174db4ed69,1,1.17,False,-0.004,0,0.95,0.04
 174db4ed69,2,2.19,False,-0.004,0,0.95,0.04
 174db4ed69,5,5.18,False,-0.004,0,0.95,0.04
