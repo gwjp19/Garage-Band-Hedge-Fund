@@ -571,3 +571,8 @@ ts_utc,sport,kalshi_event,poly_slug,min_from_start,team0,team1,k_ask0,k_qty0,k_a
 2026-12-21T20:58:55Z,cbb,KXNCAAMBGAME-26DEC21LMCND,aec-cbb-lemyn-nd-2026-12-21,118.9,Notre Dame,Le Moyne,,0,,0,,0,,0,,
 2026-12-21T20:58:56Z,cbb,KXNCAAMBGAME-26DEC21UNFTXAM,aec-cbb-nfl-txam-2026-12-21,118.9,North Florida,Texas A&M,,0,,0,,0,,0,,
 2026-12-21T20:58:56Z,cfb,KXNCAAFGAME-26DEC21WMUTXST,aec-cfb-wmich-txst-2026-12-21,88.9,Western Michigan,Texas St.,,0,,0,0.01,131230.74,0.995,11663.98,,
+2026-12-21T20:59:31Z,cbb,KXNCAAMBGAME-26DEC21UNCAUAB,aec-cbb-ncashe-uab-2026-12-21,59.5,UNC Asheville,UAB,0.11,5804.01,0.89,1.37,0.13,1206.6,0.88,1083.77,-0.00693,0
+2026-12-21T20:59:31Z,cbb,KXNCAAMBGAME-26DEC21SIUEUMKC,aec-cbb-siue-umkc-2026-12-21,59.5,Kansas City,SIU Edwardsville,0.31,261.32,0.69,113.49,0.32,1662.01,0.69,2466.17,-0.03532,0
+2026-12-21T20:59:31Z,cbb,KXNCAAMBGAME-26DEC21EKYAFA,aec-cbb-ekent-airf-2026-12-21,59.5,Eastern Kentucky,Air Force,0.05,31052.41,0.96,16497.84,0.05,3990.89,0.96,6146.34,-0.01705,0
+2026-12-21T20:59:50Z,cbb,KXNCAAMBGAME-26DEC21DETMICH,aec-cbb-det-mich-2026-12-21,-0.2,Michigan,Detroit Mercy,,0,,0,,0,,0,,
+2026-12-21T20:59:52Z,cbb,KXNCAAMBGAME-26DEC21MRMKME,aec-cbb-merri-maine-2026-12-21,119.9,Merrimack,Maine,,0,,0,,0,,0,,
