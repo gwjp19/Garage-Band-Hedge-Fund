@@ -150,3 +150,6 @@ ts_utc,sport,kalshi_event,poly_slug,min_from_start,team0,team1,k_ask0,k_qty0,k_a
 2026-12-21T17:58:10Z,cbb,KXNCAAMBGAME-26DEC21SCUSMIA,aec-cbb-scup-mia-2026-12-21,-1.8,USC Upstate,Miami (FL),,0,,0,,0,,0,,
 2026-12-21T17:58:11Z,cfb,KXNCAAFGAME-26DEC21APPMTU,aec-cfb-applst-mtnst-2026-12-21,118.2,Middle Tennessee,Appalachian St.,,0,,0,,0,,0,,
 2026-12-21T17:58:30Z,cbb,KXNCAAMBGAME-26DEC21UNOIW,aec-cbb-no-incar-2026-12-21,58.5,New Orleans,Incarnate Word,0.53,33832.28,0.48,30589.63,0.53,13867.49,0.48,11437.74,-0.05116,1
+2026-12-21T17:59:11Z,cfb,KXNCAAFGAME-26DEC21APPMTU,aec-cfb-applst-mtnst-2026-12-21,119.2,Middle Tennessee,Appalachian St.,,0,,0,0.01,33629.18,0.995,36380.81,,
+2026-12-21T17:59:30Z,cbb,KXNCAAMBGAME-26DEC21SCUSMIA,aec-cbb-scup-mia-2026-12-21,-0.5,USC Upstate,Miami (FL),,0,,0,,0,,0,,
+2026-12-21T17:59:30Z,cbb,KXNCAAMBGAME-26DEC21UNOIW,aec-cbb-no-incar-2026-12-21,59.5,New Orleans,Incarnate Word,0.53,23946.28,0.48,8960.14,0.53,15943.78,0.48,4200.74,-0.05116,1
