@@ -498,3 +498,6 @@ ts_utc,sport,kalshi_event,poly_slug,min_from_start,team0,team1,k_ask0,k_qty0,k_a
 2026-12-21T21:58:53Z,cbb,KXNCAAMBGAME-26DEC21UICMOSU,aec-cbb-illchi-msrst-2026-12-21,118.9,UIC,Missouri St.,,0,,0,,0,,0,,
 2026-12-21T21:58:53Z,cbb,KXNCAAMBGAME-26DEC21SIUEUMKC,aec-cbb-siue-umkc-2026-12-21,118.9,Kansas City,SIU Edwardsville,0.98,30082.04,0.03,937.3,0.95,68.7,0.06,133.0,0.01343,1
 2026-12-21T21:58:54Z,cbb,KXNCAAMBGAME-26DEC21EKYAFA,aec-cbb-ekent-airf-2026-12-21,118.9,Eastern Kentucky,Air Force,,0,,0,,0,,0,,
+2026-12-21T21:59:50Z,cbb,KXNCAAMBGAME-26DEC21BSUSCU,aec-cbb-sanclr-boise-2026-12-21,-30.2,Santa Clara,Boise St.,0.37,834.71,0.63,22051.57,0.37,2279.71,0.64,4303.68,-0.03854,1
+2026-12-21T21:59:51Z,cbb,KXNCAAMBGAME-26DEC21SFTLSA,aec-cbb-tulsa-sf-2026-12-21,59.9,Tulsa,San Francisco,0.51,70452.13,0.5,51056.03,0.51,23085.6,0.5,15840.59,-0.05124,1
+2026-12-21T21:59:52Z,cfb,KXNCAAFGAME-26DEC21WMUTXST,aec-cfb-wmich-txst-2026-12-21,149.9,Western Michigan,Texas St.,,0,,0,,0,,0,,
