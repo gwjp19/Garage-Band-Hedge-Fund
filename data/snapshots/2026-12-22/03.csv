@@ -1,0 +1,22 @@
+ts_utc,sport,kalshi_event,poly_slug,min_from_start,team0,team1,k_ask0,k_qty0,k_ask1,k_qty1,p_ask0,p_qty0,p_ask1,p_qty1,best_profit_per_pair,best_combo
+2026-12-22T03:00:03Z,cbb,KXNCAAMBGAME-26DEC21BELILST,aec-cbb-belm-illst-2026-12-21,60.1,Illinois St.,Belmont,0.72,63059.06,0.29,19307.17,0.72,13938.61,0.29,5259.23,-0.04365,1
+2026-12-22T03:00:04Z,cbb,KXNCAAMBGAME-26DEC21LIPPEAY,aec-cbb-lipsc-ausp-2026-12-21,120.1,Austin Peay,Lipscomb,,0,,0,,0,,0,,
+2026-12-22T03:00:04Z,cbb,KXNCAAMBGAME-26DEC21SFAAMCC,aec-cbb-sfaus-tamu-2026-12-21,120.1,Stephen F. Austin,Texas A&M-Corpus Christi,0.32,0.39,0.69,1023.77,0.33,9.0,0.68,43.31,-0.041,0
+2026-12-22T03:00:04Z,cbb,KXNCAAMBGAME-26DEC21GBSDST,aec-cbb-gb-sdkst-2026-12-21,120.1,South Dakota St.,Green Bay,0.51,8163.82,0.5,7883.06,0.51,82.67,0.5,64.93,-0.05125,0
+2026-12-22T03:00:23Z,cbb,KXNCAAMBGAME-26DEC21NIUARIZ,aec-cbb-nill-arz-2026-12-21,60.4,Northern Illinois,Arizona,,0,,0,,0,,0,,
+2026-12-22T03:00:24Z,cbb,KXNCAAMBGAME-26DEC21CITUNC,aec-cbb-cita-ncar-2026-12-21,120.4,North Carolina,The Citadel,,0,,0,,0,,0,,
+2026-12-22T03:00:25Z,cbb,KXNCAAMBGAME-26DEC21PVTEX,aec-cbb-pvam-tx-2026-12-21,120.4,Texas,Prairie View A&M,,0,,0,,0,,0,,
+2026-12-22T03:00:43Z,cbb,KXNCAAMBGAME-26DEC21UNMORST,aec-cbb-nmx-oregst-2026-12-21,120.7,New Mexico,Oregon St.,,0,,0,,0,,0,,
+2026-12-22T03:00:45Z,cbb,KXNCAAMBGAME-26DEC21LAMUTRGV,aec-cbb-lamar-utrgv-2026-12-21,150.8,UT Rio Grande Valley,Lamar,,0,,0,,0,,0,,
+2026-12-22T03:01:03Z,cbb,KXNCAAMBGAME-26DEC21KENTUTEP,aec-cbb-kentst-utep-2026-12-21,61.1,UTEP,Kent St.,0.66,2911.3,0.35,371.32,0.6,458.38,0.41,972.01,0.0112,1
+2026-12-22T03:01:03Z,cbb,KXNCAAMBGAME-26DEC21BELILST,aec-cbb-belm-illst-2026-12-21,61.1,Illinois St.,Belmont,0.72,50802.54,0.29,18214.88,0.72,13897.61,0.29,5222.23,-0.04365,1
+2026-12-22T03:01:04Z,cbb,KXNCAAMBGAME-26DEC21SFAAMCC,aec-cbb-sfaus-tamu-2026-12-21,121.1,Stephen F. Austin,Texas A&M-Corpus Christi,0.32,4184.76,0.69,10055.44,0.32,4373.87,0.69,2929.83,-0.04562,0
+2026-12-22T03:01:04Z,cbb,KXNCAAMBGAME-26DEC21GBSDST,aec-cbb-gb-sdkst-2026-12-21,121.1,South Dakota St.,Green Bay,0.51,12382.18,0.5,3905.04,0.51,430.65,0.5,590.57,-0.05124,1
+2026-12-22T03:01:05Z,cbb,KXNCAAMBGAME-26DEC21LINWKSU,aec-cbb-jac-kanst-2026-12-21,121.1,Lindenwood,Kansas St.,,0,,0,,0,,0,,
+2026-12-22T03:01:24Z,cbb,KXNCAAMBGAME-26DEC21LIPPEAY,aec-cbb-lipsc-ausp-2026-12-21,121.4,Austin Peay,Lipscomb,,0,,0,,0,,0,,
+2026-12-22T03:01:24Z,cbb,KXNCAAMBGAME-26DEC21CITUNC,aec-cbb-cita-ncar-2026-12-21,121.4,North Carolina,The Citadel,,0,,0,,0,,0,,
+2026-12-22T03:01:43Z,cbb,KXNCAAMBGAME-26DEC21NIUARIZ,aec-cbb-nill-arz-2026-12-21,61.7,Northern Illinois,Arizona,,0,,0,,0,,0,,
+2026-12-22T03:01:43Z,cbb,KXNCAAMBGAME-26DEC21UNMORST,aec-cbb-nmx-oregst-2026-12-21,121.7,New Mexico,Oregon St.,,0,,0,,0,,0,,
+2026-12-22T03:01:45Z,cbb,KXNCAAMBGAME-26DEC21PVTEX,aec-cbb-pvam-tx-2026-12-21,121.8,Texas,Prairie View A&M,,0,,0,,0,,0,,
+2026-12-22T03:02:03Z,cbb,KXNCAAMBGAME-26DEC21BELILST,aec-cbb-belm-illst-2026-12-21,62.1,Illinois St.,Belmont,0.72,50540.54,0.29,17442.02,0.72,13769.88,0.29,5222.23,-0.04365,1
+2026-12-22T03:02:05Z,cbb,KXNCAAMBGAME-26DEC21LAMUTRGV,aec-cbb-lamar-utrgv-2026-12-21,152.1,UT Rio Grande Valley,Lamar,,0,,0,,0,,0,,
