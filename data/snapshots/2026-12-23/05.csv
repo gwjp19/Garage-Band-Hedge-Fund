@@ -1,0 +1,33 @@
+ts_utc,sport,kalshi_event,poly_slug,min_from_start,team0,team1,k_ask0,k_qty0,k_ask1,k_qty1,p_ask0,p_qty0,p_ask1,p_qty1,best_profit_per_pair,best_combo
+2026-12-23T05:00:20Z,cbb,KXNCAAMBGAME-26DEC22NDSUCSN,aec-cbb-ndkst-csunr-2026-12-22,120.3,North Dakota St.,Cal State Northridge,,0,,0,,0,,0,,
+2026-12-23T05:00:21Z,cbb,KXNCAAMBGAME-26DEC22CPUNLV,aec-cbb-calpol-unlv-2026-12-22,120.4,UNLV,Cal Poly,0.51,3906.3,0.5,353.23,0.53,38.0,0.48,2.0,-0.0335,0
+2026-12-23T05:00:21Z,cbb,KXNCAAMBGAME-26DEC22PACSAC,aec-cbb-pacfc-sacst-2026-12-22,120.4,Sacramento St.,Pacific,,0,,0,,0,,0,,
+2026-12-23T05:00:21Z,cbb,KXNCAAMBGAME-26DEC22WMUUSC,aec-cbb-wmich-usc-2026-12-22,120.4,Western Michigan,USC,,0,,0,,0,,0,,
+2026-12-23T05:00:22Z,cfb,KXNCAAFGAME-26DEC22ASUWASH,aec-cfb-arzst-wash-2026-12-22,210.4,Washington,Arizona St.,,0,,0,,0,,0,,
+2026-12-23T05:00:40Z,cbb,KXNCAAMBGAME-26DEC23ALSTHAW,aec-cbb-alast-hawaii-2026-12-23,0.7,Hawai'i,Alabama St.,0.95,98904.53,0.05,19345.48,0.96,5464.8,0.05,3135.8,-0.00791,0
+2026-12-23T05:00:41Z,cbb,KXNCAAMBGAME-26DEC22UCDSEA,aec-cbb-ucdv-sea-2026-12-22,120.7,UC Davis,Seattle,,0,,0,,0,,0,,
+2026-12-23T05:00:42Z,cbb,KXNCAAMBGAME-26DEC22EWUWSU,aec-cbb-ewash-washst-2026-12-22,120.7,Washington St.,Eastern Washington,0.99,101013.51,0.02,93191.08,0.99,64635.73,0.02,10796.85,,
+2026-12-23T05:01:20Z,cbb,KXNCAAMBGAME-26DEC22NDSUCSN,aec-cbb-ndkst-csunr-2026-12-22,121.3,North Dakota St.,Cal State Northridge,,0,,0,,0,,0,,
+2026-12-23T05:01:21Z,cbb,KXNCAAMBGAME-26DEC22CPUNLV,aec-cbb-calpol-unlv-2026-12-22,121.4,UNLV,Cal Poly,0.51,7789.25,0.5,1322.78,0.51,4511.07,0.5,580.36,-0.05124,1
+2026-12-23T05:01:21Z,cbb,KXNCAAMBGAME-26DEC22WMUUSC,aec-cbb-wmich-usc-2026-12-22,121.4,Western Michigan,USC,,0,,0,,0,,0,,
+2026-12-23T05:01:22Z,cfb,KXNCAAFGAME-26DEC22ASUWASH,aec-cfb-arzst-wash-2026-12-22,211.4,Washington,Arizona St.,,0,,0,,0,,0,,
+2026-12-23T05:01:40Z,cbb,KXNCAAMBGAME-26DEC23ALSTHAW,aec-cbb-alast-hawaii-2026-12-23,1.7,Hawai'i,Alabama St.,0.95,102131.22,0.06,26769.12,0.96,19385.5,0.05,3313.47,-0.00791,0
+2026-12-23T05:01:41Z,cbb,KXNCAAMBGAME-26DEC22UCDSEA,aec-cbb-ucdv-sea-2026-12-22,121.7,UC Davis,Seattle,,0,,0,,0,,0,,
+2026-12-23T05:01:41Z,cbb,KXNCAAMBGAME-26DEC22PACSAC,aec-cbb-pacfc-sacst-2026-12-22,121.7,Sacramento St.,Pacific,,0,,0,,0,,0,,
+2026-12-23T05:01:42Z,cbb,KXNCAAMBGAME-26DEC22EWUWSU,aec-cbb-ewash-washst-2026-12-22,121.7,Washington St.,Eastern Washington,0.99,28310.02,0.02,58667.47,0.99,44762.47,0.02,11447.7,,
+2026-12-23T05:02:21Z,cbb,KXNCAAMBGAME-26DEC22CPUNLV,aec-cbb-calpol-unlv-2026-12-22,122.4,UNLV,Cal Poly,0.77,0.07,0.22,561.01,0.49,1.0,0.52,109.0,0.246,1
+2026-12-23T05:02:21Z,cbb,KXNCAAMBGAME-26DEC22WMUUSC,aec-cbb-wmich-usc-2026-12-22,122.4,Western Michigan,USC,,0,,0,,0,,0,,
+2026-12-23T05:02:22Z,cfb,KXNCAAFGAME-26DEC22ASUWASH,aec-cfb-arzst-wash-2026-12-22,212.4,Washington,Arizona St.,,0,,0,,0,,0,,
+2026-12-23T05:02:40Z,cbb,KXNCAAMBGAME-26DEC23ALSTHAW,aec-cbb-alast-hawaii-2026-12-23,2.7,Hawai'i,Alabama St.,0.95,58922.23,0.06,19972.2,0.95,9327.59,0.06,2750.18,-0.01851,1
+2026-12-23T05:02:40Z,cbb,KXNCAAMBGAME-26DEC22NDSUCSN,aec-cbb-ndkst-csunr-2026-12-22,122.7,North Dakota St.,Cal State Northridge,,0,,0,,0,,0,,
+2026-12-23T05:03:01Z,cbb,KXNCAAMBGAME-26DEC22UCDSEA,aec-cbb-ucdv-sea-2026-12-22,123.0,UC Davis,Seattle,,0,,0,,0,,0,,
+2026-12-23T05:03:01Z,cbb,KXNCAAMBGAME-26DEC22PACSAC,aec-cbb-pacfc-sacst-2026-12-22,123.0,Sacramento St.,Pacific,,0,,0,,0,,0,,
+2026-12-23T05:03:02Z,cbb,KXNCAAMBGAME-26DEC22EWUWSU,aec-cbb-ewash-washst-2026-12-22,123.0,Washington St.,Eastern Washington,,0,,0,,0,,0,,
+2026-12-23T05:03:40Z,cbb,KXNCAAMBGAME-26DEC23ALSTHAW,aec-cbb-alast-hawaii-2026-12-23,3.7,Hawai'i,Alabama St.,0.95,68134.71,0.06,64466.8,0.95,9327.59,0.06,11763.41,-0.01851,1
+2026-12-23T05:03:41Z,cbb,KXNCAAMBGAME-26DEC22CPUNLV,aec-cbb-calpol-unlv-2026-12-22,123.7,UNLV,Cal Poly,0.92,1.46,0.09,18849.13,0.92,1.0,0.09,118.0,-0.027,1
+2026-12-23T05:03:41Z,cbb,KXNCAAMBGAME-26DEC22WMUUSC,aec-cbb-wmich-usc-2026-12-22,123.7,Western Michigan,USC,,0,,0,,0,,0,,
+2026-12-23T05:03:42Z,cfb,KXNCAAFGAME-26DEC22ASUWASH,aec-cfb-arzst-wash-2026-12-22,213.7,Washington,Arizona St.,,0,,0,,0,,0,,
+2026-12-23T05:04:01Z,cbb,KXNCAAMBGAME-26DEC22NDSUCSN,aec-cbb-ndkst-csunr-2026-12-22,124.0,North Dakota St.,Cal State Northridge,,0,,0,,0,,0,,
+2026-12-23T05:04:01Z,cbb,KXNCAAMBGAME-26DEC22UCDSEA,aec-cbb-ucdv-sea-2026-12-22,124.0,UC Davis,Seattle,,0,,0,,0,,0,,
+2026-12-23T05:04:01Z,cbb,KXNCAAMBGAME-26DEC22PACSAC,aec-cbb-pacfc-sacst-2026-12-22,124.0,Sacramento St.,Pacific,,0,,0,,0,,0,,
+2026-12-23T05:04:02Z,cbb,KXNCAAMBGAME-26DEC22EWUWSU,aec-cbb-ewash-washst-2026-12-22,124.0,Washington St.,Eastern Washington,,0,,0,,0,,0,,
