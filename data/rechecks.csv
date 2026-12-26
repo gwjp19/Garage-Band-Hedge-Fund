@@ -4078,6 +4078,9 @@ trade_id,delay_sec,actual_sec,still_profitable,profit_per_pair,pairs,kalshi_pric
 6d7053fc6e,1,1.5,False,-0.00452,100,0.28,0.69
 6d7053fc6e,2,2.5,False,-0.00452,100,0.28,0.69
 6d7053fc6e,5,5.17,False,-0.04292,100,0.28,0.73
+6d7a3bd1d8,1,1.2,True,0.03276,100,0.09,0.86
+6d7a3bd1d8,2,2.2,True,0.03276,100,0.09,0.86
+6d7a3bd1d8,5,5.2,True,0.03276,100,0.09,0.86
 6d8d0dd00b,1,1.24,False,0.021,0,0.06,0.9
 6d8d0dd00b,2,2.22,False,-0.01485,100,0.1,0.9
 6d8d0dd00b,5,5.2,False,-0.01485,100,0.1,0.9
