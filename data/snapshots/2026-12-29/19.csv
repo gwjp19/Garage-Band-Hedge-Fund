@@ -1,0 +1,6 @@
+ts_utc,sport,kalshi_event,poly_slug,min_from_start,team0,team1,k_ask0,k_qty0,k_ask1,k_qty1,p_ask0,p_qty0,p_ask1,p_qty1,best_profit_per_pair,best_combo
+2026-12-29T19:00:14Z,cbb,KXNCAAMBGAME-26DEC29STNHDART,aec-cbb-stnh-dart-2026-12-29,0.2,Stonehill,Dartmouth,0.27,402.01,0.74,276.79,0.26,3072.65,0.75,8975.99,-0.03178,1
+2026-12-29T19:00:14Z,cbb,KXNCAAMBGAME-26DEC29AMCCHOU,aec-cbb-tamu-hou-2026-12-29,0.2,Houston,Texas A&M-Corpus Christi,,0,,0,,0,,0,,
+2026-12-29T19:00:15Z,cbb,KXNCAAMBGAME-26DEC29HCUOKST,aec-cbb-houbap-okst-2026-12-29,0.3,Oklahoma St.,Houston Christian,0.98,20985.24,0.03,175329.93,0.98,9240.47,0.03,69029.45,,
+2026-12-29T19:00:34Z,cbb,KXNCAAMBGAME-26DEC29UVACLEM,aec-cbb-vir-clmsn-2026-12-29,120.6,Virginia,Clemson,,0,,0,0.99,557.01,0.02,2205.6,,
+2026-12-29T19:00:34Z,cfb,KXNCAAFGAME-26DEC29ECUSCAR,aec-cfb-ecar-sc-2026-12-29,0.6,South Carolina,East Carolina,0.87,67076.23,0.14,398679.63,0.87,632.01,0.135,131.93,-0.02409,0
