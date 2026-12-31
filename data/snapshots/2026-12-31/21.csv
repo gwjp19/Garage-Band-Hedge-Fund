@@ -1101,3 +1101,7 @@ ts_utc,sport,kalshi_event,poly_slug,min_from_start,team0,team1,k_ask0,k_qty0,k_a
 2026-12-31T21:59:37Z,cbb,KXNCAAMBGAME-26DEC31ULLGASO,aec-cbb-loulaf-gas-2026-12-31,119.6,Louisiana,Georgia Southern,0.29,544.36,0.7,0.1,0.33,1.0,0.68,10.0,-0.0057,0
 2026-12-31T21:59:37Z,cbb,KXNCAAMBGAME-26DEC31LTCCAR,aec-cbb-loutch-coast-2026-12-31,119.6,Louisiana Tech,Coastal Carolina,,0,,0,,0,,0,,
 2026-12-31T21:59:37Z,cfb,KXNCAAFGAME-26DEC31USCMISS,aec-cfb-usc-miss-2026-12-31,74.6,USC,Ole Miss,0.5,171081.71,0.51,125151.55,0.485,33235.33,0.52,67143.78,-0.03623,1
+2026-12-31T21:59:54Z,cbb,KXNCAAMBGAME-26DEC31UCSDCSF,aec-cbb-ucsd-csufl-2026-12-31,-0.1,UC San Diego,Cal State Fullerton,0.28,4482.15,0.72,22.85,0.28,5900.01,0.73,4707.37,-0.03368,1
+2026-12-31T21:59:54Z,cbb,KXNCAAMBGAME-26DEC31MTUJVST,aec-cbb-mtnst-jaxst-2026-12-31,-0.1,Middle Tennessee,Jacksonville St.,0.47,30275.35,0.54,13682.33,0.47,6701.8,0.54,5291.38,-0.05106,1
+2026-12-31T21:59:57Z,cbb,KXNCAAMBGAME-26DEC31JACUTA,aec-cbb-jax-txa-2026-12-31,120.0,UT Arlington,Jacksonville,,0,,0,,0,,0,,
+2026-12-31T21:59:58Z,cbb,KXNCAAMBGAME-26DEC31FIUNMSU,aec-cbb-flint-nmxst-2026-12-31,60.0,New Mexico St.,Florida International,0.61,33536.48,0.4,13796.15,0.61,10954.62,0.4,13974.66,-0.0494,1
